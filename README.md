@@ -2,11 +2,15 @@
 多项目日志web查看系统，并有tail，less等功能  
 http://www.finderweb.net/    docker版
 
+# docker镜像
 hub.docker.com
 https://hub.docker.com/r/adockero/finderweb
 
 
-[![finderweb](http://dockeri.co/image/adockero/finderweb)](https://hub.docker.com/r/adockero/finderweb)
+[![Docker Pulls](https://shieldcn.dev/docker/pulls/adockero/finderweb)](https://hub.docker.com/r/adockero/finderweb)
+[![Docker Image Size](https://img.shields.io/docker/image-size/adockero/finderweb)](https://hub.docker.com/r/adockero/finderweb)
+[![Docker Version](https://img.shields.io/docker/v/adockero/finderweb)](https://hub.docker.com/r/adockero/finderweb)
+
 
 # 使用
 
